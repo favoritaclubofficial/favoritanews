@@ -1,11 +1,39 @@
 {
- "nota": "Immagini per il terzo posto dello schema articolo, articolo, foto. Usare la prima con usata vuoto. Le foto reali-* sono in pausa (foto/in-pausa.json): non usarle finché il proprietario non decide.",
+ "nota": "Immagini per il terzo posto dello schema articolo, articolo, foto. Usare la prima con usata vuoto. Le foto reali-* sono in pausa (foto/in-pausa.json): non usarle finché il proprietario non decide. Il campo file parte da foto/, tranne i reel che partono dalla radice.",
  "foto": [
+  {
+   "file": "titoli/giuseppe-tramonto-1.jpg",
+   "tipo": "foto reale del proprietario",
+   "alt": "La Curva Nord del Barbera piena al tramonto. Testo: Ci manchi, Barbera",
+   "didascalia": "",
+   "usata": "2027-01-01"
+  },
+  {
+   "file": "reel/2027-01-02-curva.mp4",
+   "tipo": "reel del proprietario, vale come foto nello schema",
+   "alt": "Certi rumori li riconosci subito",
+   "didascalia": "",
+   "usata": "2027-01-02"
+  },
+  {
+   "file": "titoli/giuseppe-pioggia-1.jpg",
+   "tipo": "foto reale del proprietario",
+   "alt": "Il Barbera sotto la pioggia, con i primi tifosi sugli spalti. Testo: Tu ci vai lo stesso?",
+   "didascalia": "Pioggia, sedili bagnati e qualcuno già al suo posto.\n\nC'è chi guarda il meteo e chi guarda solo l'orario della partita.\n\n💬 Qual è la partita più bagnata che hai visto al Barbera? Manda il post a chi era con te.\n\n#Palermo #Barbera #ForzaPalermo #Rosanero #CurvaNord",
+   "usata": ""
+  },
+  {
+   "file": "titoli/giuseppe-orario-1.jpg",
+   "tipo": "foto reale del proprietario",
+   "alt": "Il prato del Barbera prima della partita, con la tribuna coperta. Testo: Tu a che ora arrivi?",
+   "didascalia": "Il momento che conosce solo chi arriva presto.\n\nLo stadio si riempie piano, il prato è pronto, manca ancora tutto.\n\n💬 Tu quanto prima arrivi? Tagga quello che ti fa sempre fare tardi.\n\n#Palermo #Barbera #ForzaPalermo #Rosanero #CurvaNord",
+   "usata": ""
+  },
   {
    "file": "titoli/3-campo.jpg",
    "alt": "Illustrazione del cerchio di centrocampo visto dall'alto, in rosa. Testo: Il tuo centrocampista di sempre?",
    "didascalia": "Tutto riparte da qui.\n\nChi è il tuo centrocampista rosanero di sempre?\n\n#Palermo #ForzaPalermo #Rosanero",
-   "usata": "2027-01-01",
+   "usata": "",
    "tipo": "illustrazione",
    "originale_senza_titolo": "3-campo.jpg"
   },
