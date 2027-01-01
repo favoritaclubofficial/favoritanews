@@ -1,0 +1,41 @@
+{
+ "nota": "Immagini d'atmosfera (illustrazioni digitali, non foto reali) per il terzo posto dello schema articolo, articolo, foto. Usare la prima con usata vuoto, poi scrivere la data. Finite tutte, ricominciare dalla meno recente.",
+ "foto": [
+  {
+   "file": "5-sciarpa.jpg",
+   "alt": "Illustrazione di una sciarpa a maglia a strisce rosa e nere",
+   "didascalia": "La prima sciarpa non si scorda mai.\n\nChi te l'ha regalata?\n\n#Palermo #ForzaPalermo #Rosanero",
+   "usata": "2027-01-01"
+  },
+  {
+   "file": "3-campo.jpg",
+   "alt": "Illustrazione del cerchio di centrocampo visto dall'alto, in rosa",
+   "didascalia": "Tutto riparte da qui.\n\nChi è il tuo centrocampista rosanero di sempre?\n\n#Palermo #ForzaPalermo #Rosanero",
+   "usata": ""
+  },
+  {
+   "file": "4-seggiolini.jpg",
+   "alt": "Illustrazione di seggiolini dello stadio rosa e neri",
+   "didascalia": "Il tuo posto ti aspetta.\n\nIn che settore vai di solito?\n\n#Palermo #Barbera #ForzaPalermo",
+   "usata": ""
+  },
+  {
+   "file": "2-rete.jpg",
+   "alt": "Illustrazione di una rete da calcio con luci rosa sullo sfondo",
+   "didascalia": "Quel rumore che aspetti tutta la settimana.\n\nQual è il gol che rivedresti mille volte?\n\n#Palermo #ForzaPalermo #Rosanero",
+   "usata": ""
+  },
+  {
+   "file": "1-tramonto.jpg",
+   "alt": "Illustrazione di un monte sul mare al tramonto, con il cielo rosa",
+   "didascalia": "A volte anche il cielo tifa.\n\nDa dove ci segui?\n\n#Palermo #ForzaPalermo #Rosanero",
+   "usata": ""
+  },
+  {
+   "file": "6-riflettori.jpg",
+   "alt": "Illustrazione di un riflettore da stadio acceso nella nebbia rosa",
+   "didascalia": "Quando si accendono le luci, il resto sparisce.\n\nPartita di sera o di pomeriggio?\n\n#Palermo #ForzaPalermo #Rosanero",
+   "usata": ""
+  }
+ ]
+}
