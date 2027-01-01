@@ -1,6 +1,6 @@
 {
  "nota": "Notizie gia trattate. Aggiornare a ogni giro con novita. Tenere le ultime 60.",
- "ultimo_controllo": "2027-01-01T17:40:00+01:00",
+ "ultimo_controllo": "2027-01-01T21:00:00+01:00",
  "notizie": [
   {
    "data": "2026-12-30",
@@ -82,6 +82,17 @@
     "Palermo FC"
    ],
    "post": "2027-01-08-palermo-empoli"
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "Corona: il Palermo sarebbe orientato a lasciarlo in prestito all'Entella fino a fine stagione",
+   "stato": "voce",
+   "fonti": [
+    "Il Secolo XIX",
+    "Mediagol"
+   ],
+   "post": ""
   }
- ]
+ ],
+ "copertura": "Nel giro delle 21 del 1 gennaio le pagine lette erano copie ferme alle 14:15 (Mediagol) o prima: ricontrollare le notizie uscite dal pomeriggio del 1 gennaio."
 }
