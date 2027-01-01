@@ -1,41 +1,87 @@
 {
- "nota": "Immagini d'atmosfera (illustrazioni digitali, non foto reali) per il terzo posto dello schema articolo, articolo, foto. Usare la prima con usata vuoto, poi scrivere la data. Finite tutte, ricominciare dalla meno recente.",
+ "nota": "Immagini per il terzo posto dello schema articolo, articolo, foto. Usare la prima con usata vuoto. Le foto reali richiedono sempre il credito nella didascalia.",
  "foto": [
   {
-   "file": "5-sciarpa.jpg",
-   "alt": "Illustrazione di una sciarpa a maglia a strisce rosa e nere",
-   "didascalia": "La prima sciarpa non si scorda mai.\n\nChi te l'ha regalata?\n\n#Palermo #ForzaPalermo #Rosanero",
+   "file": "reale-la12.jpg",
+   "tipo": "foto reale",
+   "alt": "Il Barbera pieno con lo striscione LA 12 in curva, Palermo-Sampdoria del 17 maggio 2024",
+   "didascalia": "Il Barbera quando canta tutto insieme.\n\nPalermo-Sampdoria, 17 maggio 2024. Tu c'eri?\n\n📷 Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0 (ritagliata)\n\n#Palermo #Barbera #ForzaPalermo",
+   "credito": "Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0 (ritagliata)",
+   "originale": "https://commons.wikimedia.org/wiki/File:Palermo_FC_-_UC_Sampdoria,_17_May_2024_03.jpg",
+   "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
    "usata": "2027-01-01"
+  },
+  {
+   "file": "reale-curva-nord.jpg",
+   "tipo": "foto reale",
+   "alt": "La Curva Nord del Barbera piena di sciarpe rosanero, Palermo-Salernitana del 6 ottobre 2024",
+   "didascalia": "Curva Nord, sciarpe in alto.\n\nPalermo-Salernitana, 6 ottobre 2024. Qual è il coro che ti dà i brividi?\n\n📷 Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0 (ritagliata)\n\n#Palermo #CurvaNord #ForzaPalermo",
+   "credito": "Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0 (ritagliata)",
+   "originale": "https://commons.wikimedia.org/wiki/File:Palermo_FC_v_US_Salernitana_1919,_6_October_2024_02.jpg",
+   "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "usata": ""
   },
   {
    "file": "3-campo.jpg",
    "alt": "Illustrazione del cerchio di centrocampo visto dall'alto, in rosa",
    "didascalia": "Tutto riparte da qui.\n\nChi è il tuo centrocampista rosanero di sempre?\n\n#Palermo #ForzaPalermo #Rosanero",
+   "usata": "",
+   "tipo": "illustrazione"
+  },
+  {
+   "file": "reale-124-anni.jpg",
+   "tipo": "foto reale",
+   "alt": "Lo striscione 124 anni di passione nella Curva Nord, Palermo-Cittadella del 3 novembre 2024",
+   "didascalia": "124 anni di passione, e non sono bastati.\n\nPalermo-Cittadella, 3 novembre 2024. Da quanto tempo tifi Palermo?\n\n📷 Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0 (ritagliata)\n\n#Palermo #CurvaNord #Rosanero",
+   "credito": "Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0 (ritagliata)",
+   "originale": "https://commons.wikimedia.org/wiki/File:Palermo_FC_v_AS_Cittadella,_3_November_2024_-_08.jpg",
+   "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "usata": ""
+  },
+  {
+   "file": "5-sciarpa.jpg",
+   "alt": "Illustrazione di una sciarpa a maglia a strisce rosa e nere",
+   "didascalia": "La prima sciarpa non si scorda mai.\n\nChi te l'ha regalata?\n\n#Palermo #ForzaPalermo #Rosanero",
+   "usata": "",
+   "tipo": "illustrazione"
+  },
+  {
+   "file": "reale-notte.jpg",
+   "tipo": "foto reale",
+   "alt": "Il Barbera di sera prima di Palermo-Cremonese del 26 dicembre 2023",
+   "didascalia": "Il Barbera di notte, prima che cominci tutto.\n\nPalermo-Cremonese, 26 dicembre 2023. A che ora arrivi allo stadio?\n\n📷 Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0 (ritagliata)\n\n#Palermo #Barbera #ForzaPalermo",
+   "credito": "Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0 (ritagliata)",
+   "originale": "https://commons.wikimedia.org/wiki/File:Palermo_FC_v_US_Cremonese,_26_December_2023_01.jpg",
+   "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
    "usata": ""
   },
   {
    "file": "4-seggiolini.jpg",
    "alt": "Illustrazione di seggiolini dello stadio rosa e neri",
    "didascalia": "Il tuo posto ti aspetta.\n\nIn che settore vai di solito?\n\n#Palermo #Barbera #ForzaPalermo",
-   "usata": ""
+   "usata": "",
+   "tipo": "illustrazione"
   },
   {
    "file": "2-rete.jpg",
    "alt": "Illustrazione di una rete da calcio con luci rosa sullo sfondo",
    "didascalia": "Quel rumore che aspetti tutta la settimana.\n\nQual è il gol che rivedresti mille volte?\n\n#Palermo #ForzaPalermo #Rosanero",
-   "usata": ""
+   "usata": "",
+   "tipo": "illustrazione"
   },
   {
    "file": "1-tramonto.jpg",
    "alt": "Illustrazione di un monte sul mare al tramonto, con il cielo rosa",
    "didascalia": "A volte anche il cielo tifa.\n\nDa dove ci segui?\n\n#Palermo #ForzaPalermo #Rosanero",
-   "usata": ""
+   "usata": "",
+   "tipo": "illustrazione"
   },
   {
    "file": "6-riflettori.jpg",
    "alt": "Illustrazione di un riflettore da stadio acceso nella nebbia rosa",
    "didascalia": "Quando si accendono le luci, il resto sparisce.\n\nPartita di sera o di pomeriggio?\n\n#Palermo #ForzaPalermo #Rosanero",
-   "usata": ""
+   "usata": "",
+   "tipo": "illustrazione"
   }
  ]
 }
