@@ -7,7 +7,7 @@
 # elenco:    {"tipo":"elenco","etichetta":"","titolo":"","righe":[["nome","club","frase",stato 0-4], max 4],"nota":""}
 # confronto: {"tipo":"confronto","etichetta":"","titolo":"","barre":[["etichetta",valore,"valore scritto"], max 4],"nota":""}
 # domanda:   {"tipo":"domanda","etichetta":"","titolo":"","opzioni":["",max 8],"invito":"frase per far condividere"}
-# sondaggio: {"tipo":"sondaggio", "foto":"", "etichetta":"","titolo":"","testo":""}  -> storia 1080x1920 con spazio libero per l'adesivo del sondaggio; con "invito" diventa una storia normale con il pulsante disegnato
+# sondaggio: {"tipo":"sondaggio", "foto":"", "etichetta":"","titolo":"","testo":""}  -> storia 1080x1920 con spazio libero per l'adesivo del sondaggio; con "invito" diventa una storia normale con il pulsante disegnato; con "opzioni" (2-4) mostra le risposte da votare nei commenti del post
 # stato: 1 nome accostato, 2 contatti, 3 offerta, 4 ufficiale (0 = niente scala)
 import json,sys,os
 from PIL import Image,ImageDraw,ImageFont
@@ -112,7 +112,16 @@ for i,s in enumerate(D['slide'],1):
             d.text((72+h+32,y+h/2),o,font=f,fill=p['bt'],anchor='lm'); y+=h+16
         put(d,72,max(y+20,1060) if s.get('opzioni') else 1000,s.get('invito'),936,160,50,34,p['tx'],640,92,1.2)
     else:
-        etichetta(d,s.get('etichetta'),900,p); y=put(d,72,994,s['titolo'],936,260,130,70,p['tit'],860,80,.98); put(d,72,y+18,s.get('testo'),936,110,44,32,p['tx'],540,95,1.25)
+        O=s.get('opzioni',[]); u=150 if O else 0
+        etichetta(d,s.get('etichetta'),900-u,p); y=put(d,72,994-u,s['titolo'],936,260,130,70,p['tit'],860,80,.98); put(d,72,y+18,s.get('testo'),936,110,44,32,p['tx'],540,95,1.25)+(40 if s.get('testo') else 24)
+        if O:   # risposte da votare nei commenti: 4 in due colonne, altrimenti in fila; "numeri": true se il post le numera
+            c=2 if len(O)==4 else 1; r=(len(O)+c-1)//c; h=min(128,(1440-y)/r-16); w=(936-16*(c-1))/c
+            for j,o in enumerate(O):
+                x=72+(j%c)*(w+16); q=y+(j//c)*(h+16); d.rounded_rectangle((x,q,x+w,q+h),28,fill=p['box']); n=0
+                if s.get('numeri'): n=h; d.rounded_rectangle((x,q,x+h,q+h),28,fill=p['eb']); d.text((x+h/2,q+h/2),str(j+1),font=A(56,860,80),fill=p['et'],anchor='mm')
+                f=A(54,800,82)
+                while d.textlength(o,font=f)>w-n-56: f=A(f.size-2,800,82)
+                d.text((x+n+28,q+h/2),o,font=f,fill=p['bt'],anchor='lm')
         if s.get('invito'): f=A(50,760,88); d.rounded_rectangle((72,1470,1008,1590),60,fill=p['eb']); d.text((540,1530),s['invito'],font=f,fill=p['et'],anchor='mm')
     G=ImageFont.truetype(f'{K}/gloock.ttf',32); c=p['tx']
     if k!='sondaggio':
