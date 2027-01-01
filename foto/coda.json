@@ -1,46 +1,13 @@
 {
- "nota": "Immagini per il terzo posto dello schema articolo, articolo, foto. Usare la prima con usata vuoto. Le foto reali richiedono sempre il credito nella didascalia.",
+ "nota": "Immagini per il terzo posto dello schema articolo, articolo, foto. Usare la prima con usata vuoto. Le foto reali-* sono in pausa (foto/in-pausa.json): non usarle finché il proprietario non decide.",
  "foto": [
-  {
-   "file": "titoli/reale-la12.jpg",
-   "tipo": "foto reale",
-   "alt": "Il Barbera pieno con lo striscione LA 12 in curva, Palermo-Sampdoria del 17 maggio 2024. Testo: Tu c'eri?",
-   "didascalia": "Il Barbera quando canta tutto insieme.\n\nPalermo-Sampdoria, 17 maggio 2024. Tu c'eri?\n\n📷 Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0, ritagliata e con titolo aggiunto. Anche questa grafica è CC BY-SA 4.0\n\n#Palermo #Barbera #ForzaPalermo",
-   "credito": "Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0, ritagliata e con titolo aggiunto. Anche questa grafica è CC BY-SA 4.0",
-   "originale": "https://commons.wikimedia.org/wiki/File:Palermo_FC_-_UC_Sampdoria,_17_May_2024_03.jpg",
-   "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "usata": "2027-01-01",
-   "originale_senza_titolo": "reale-la12.jpg"
-  },
-  {
-   "file": "titoli/reale-curva-nord.jpg",
-   "tipo": "foto reale",
-   "alt": "La Curva Nord del Barbera piena di sciarpe rosanero, Palermo-Salernitana del 6 ottobre 2024. Testo: Sciarpe in alto",
-   "didascalia": "Curva Nord, sciarpe in alto.\n\nPalermo-Salernitana, 6 ottobre 2024. Qual è il coro che ti dà i brividi?\n\n📷 Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0, ritagliata e con titolo aggiunto. Anche questa grafica è CC BY-SA 4.0\n\n#Palermo #CurvaNord #ForzaPalermo",
-   "credito": "Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0, ritagliata e con titolo aggiunto. Anche questa grafica è CC BY-SA 4.0",
-   "originale": "https://commons.wikimedia.org/wiki/File:Palermo_FC_v_US_Salernitana_1919,_6_October_2024_02.jpg",
-   "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "usata": "",
-   "originale_senza_titolo": "reale-curva-nord.jpg"
-  },
   {
    "file": "titoli/3-campo.jpg",
    "alt": "Illustrazione del cerchio di centrocampo visto dall'alto, in rosa. Testo: Il tuo centrocampista di sempre?",
    "didascalia": "Tutto riparte da qui.\n\nChi è il tuo centrocampista rosanero di sempre?\n\n#Palermo #ForzaPalermo #Rosanero",
-   "usata": "",
+   "usata": "2027-01-01",
    "tipo": "illustrazione",
    "originale_senza_titolo": "3-campo.jpg"
-  },
-  {
-   "file": "titoli/reale-124-anni.jpg",
-   "tipo": "foto reale",
-   "alt": "Lo striscione 124 anni di passione nella Curva Nord, Palermo-Cittadella del 3 novembre 2024. Testo: Una vita di passione",
-   "didascalia": "124 anni di passione, e non sono bastati.\n\nPalermo-Cittadella, 3 novembre 2024. Da quanto tempo tifi Palermo?\n\n📷 Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0, ritagliata e con titolo aggiunto. Anche questa grafica è CC BY-SA 4.0\n\n#Palermo #CurvaNord #Rosanero",
-   "credito": "Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0, ritagliata e con titolo aggiunto. Anche questa grafica è CC BY-SA 4.0",
-   "originale": "https://commons.wikimedia.org/wiki/File:Palermo_FC_v_AS_Cittadella,_3_November_2024_-_08.jpg",
-   "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "usata": "",
-   "originale_senza_titolo": "reale-124-anni.jpg"
   },
   {
    "file": "titoli/5-sciarpa.jpg",
@@ -49,17 +16,6 @@
    "usata": "",
    "tipo": "illustrazione",
    "originale_senza_titolo": "5-sciarpa.jpg"
-  },
-  {
-   "file": "titoli/reale-notte.jpg",
-   "tipo": "foto reale",
-   "alt": "Il Barbera di sera prima di Palermo-Cremonese del 26 dicembre 2023. Testo: A che ora arrivi?",
-   "didascalia": "Il Barbera di notte, prima che cominci tutto.\n\nPalermo-Cremonese, 26 dicembre 2023. A che ora arrivi allo stadio?\n\n📷 Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0, ritagliata e con titolo aggiunto. Anche questa grafica è CC BY-SA 4.0\n\n#Palermo #Barbera #ForzaPalermo",
-   "credito": "Foto: SonoGrazy, Wikimedia Commons, CC BY-SA 4.0, ritagliata e con titolo aggiunto. Anche questa grafica è CC BY-SA 4.0",
-   "originale": "https://commons.wikimedia.org/wiki/File:Palermo_FC_v_US_Cremonese,_26_December_2023_01.jpg",
-   "licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "usata": "",
-   "originale_senza_titolo": "reale-notte.jpg"
   },
   {
    "file": "titoli/4-seggiolini.jpg",
