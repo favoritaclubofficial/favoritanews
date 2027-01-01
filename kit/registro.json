@@ -1,0 +1,87 @@
+{
+ "nota": "Notizie gia trattate. Aggiornare a ogni giro con novita. Tenere le ultime 60.",
+ "ultimo_controllo": "2027-01-01T17:40:00+01:00",
+ "notizie": [
+  {
+   "data": "2026-12-30",
+   "tema": "Nuovo Barbera: firmata la convenzione Comune-Palermo FC; serve la gara pubblica, procedura attesa marzo-aprile, lavori previsti da giugno 2027",
+   "stato": "confermato",
+   "fonti": [
+    "Ansa",
+    "BlogSicilia"
+   ],
+   "post": "2027-01-01-barbera"
+  },
+  {
+   "data": "2026-12-28",
+   "tema": "Johnsen: trauma distorsivo ginocchio destro; crociato solo ipotizzato dalla stampa; nuovi esami nella prima settimana di gennaio",
+   "stato": "confermato il trauma, voce il crociato",
+   "fonti": [
+    "Palermo FC",
+    "Mediagol"
+   ],
+   "post": ""
+  },
+  {
+   "data": "2026-12-30",
+   "tema": "Johnsen in 20 dei 44 gol (13 gol, 7 assist)",
+   "stato": "confermato",
+   "fonti": [
+    "TifosiPalermo"
+   ],
+   "post": "2027-01-02-johnsen-numeri"
+  },
+  {
+   "data": "2027-01-01",
+   "tema": "Mercato: Shpendi (Cesena, nessuna offerta secondo il ds Mancini), Fini, Mota, Pierini, Blesa; nessun acquisto ufficiale",
+   "stato": "voce",
+   "fonti": [
+    "Sportitalia",
+    "Di Marzio",
+    "Giornale di Sicilia",
+    "A Bola"
+   ],
+   "post": "2027-01-01-mercato"
+  },
+  {
+   "data": "2027-01-01",
+   "tema": "Interesse per Colpani (Monza), Oristanio (Torino), Tramoni (Pisa), Bragantini (Mantova), De Nipoti (Atalanta U23)",
+   "stato": "voce",
+   "fonti": [
+    "Mediagol",
+    "Calciomercato.it",
+    "Tuttosport",
+    "Corriere dello Sport"
+   ],
+   "post": ""
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "Corazza (Vicenza, di proprieta del Bologna): proposta di prestito con obbligo a 6 milioni in caso di Serie A",
+   "stato": "voce",
+   "fonti": [
+    "Biancorossi.net"
+   ],
+   "post": ""
+  },
+  {
+   "data": "2026-12-30",
+   "tema": "Uscite: Gyasi possibile partente, Gomes seguito dal Catanzaro, nessuna offerta",
+   "stato": "voce",
+   "fonti": [
+    "TMW",
+    "stampa calabrese"
+   ],
+   "post": ""
+  },
+  {
+   "data": "2027-01-09",
+   "tema": "Palermo-Empoli, sabato 9 gennaio ore 17:15, Barbera; biglietti in vendita",
+   "stato": "confermato",
+   "fonti": [
+    "Palermo FC"
+   ],
+   "post": "2027-01-08-palermo-empoli"
+  }
+ ]
+}
