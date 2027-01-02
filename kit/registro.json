@@ -1,6 +1,6 @@
 {
  "nota": "Notizie gia trattate. Aggiornare a ogni giro con novita. Tenere le ultime 60.",
- "ultimo_controllo": "2027-01-02T15:41:00+01:00",
+ "ultimo_controllo": "2027-01-02T16:42:00+01:00",
  "notizie": [
   {
    "data": "2026-12-30",
@@ -57,10 +57,13 @@
   },
   {
    "data": "2026-12-31",
-   "tema": "Corazza (Vicenza, di proprieta del Bologna): proposta di prestito con obbligo a 6 milioni in caso di Serie A",
+   "tema": "Corazza (Vicenza, di proprieta del Bologna): proposta di prestito con obbligo a 6 milioni in caso di Serie A. Aggiornamento 2 gennaio: per TrivenetoGoal resta al Vicenza fino a fine stagione; il Corriere dello Sport non trova conferme all'offerta. Pista in frenata",
    "stato": "voce",
    "fonti": [
-    "Biancorossi.net"
+    "Biancorossi.net",
+    "TrivenetoGoal",
+    "Mediagol",
+    "Corriere dello Sport"
    ],
    "post": ""
   },
@@ -171,18 +174,43 @@
     "Mediagol"
    ],
    "post": "2027-01-02-fini"
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "Amey (classe 2005, del Bologna, in prestito al Frosinone fino a giugno): accostato al Palermo per la difesa, nessuna offerta; servirebbe il si di Bologna e Frosinone",
+   "stato": "voce",
+   "fonti": [
+    "Giornale di Sicilia",
+    "Mediagol"
+   ],
+   "post": ""
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "Piano di mercato da tre rinforzi: due esterni offensivi e un difensore under. Fini pista concreta, Mota possibile sostituto di Johnsen, Corazza e Blesa senza conferme. Ripresa il 3 gennaio a Torretta",
+   "stato": "voce",
+   "fonti": [
+    "Corriere dello Sport",
+    "TifosiPalermo"
+   ],
+   "post": ""
+  },
+  {
+   "data": "2027-01-02",
+   "tema": "Stankovic nuovo allenatore del Pisa, contratto fino al 30 giugno 2028 con opzione; avversario del 16 gennaio al Barbera",
+   "stato": "confermato",
+   "fonti": [
+    "Pisa, annuncio ripreso da Mediagol",
+    "Rosanero TV"
+   ],
+   "post": ""
   }
  ],
- "copertura": "Nel giro delle 13:40 del 2 gennaio le copie di Mediagol erano ferme alle 6-7 del mattino: ricontrollare le notizie uscite dalla mattina del 2 gennaio.",
+ "copertura": "Nel giro delle 16:40 del 2 gennaio il borsino Mediagol era fermo alle 20:02 del 1 gennaio, il live Serie B alle 15:03 del 2: ricontrollare le notizie uscite dopo le 15.",
  "segnalazioni_da_verificare": {
-  "nota": "Viste il 2 gennaio su altre pagine, non verificate: aprire la fonte prima di usarle, poi togliere la voce da qui. Buone per Rosa o nero? delle 21:00.",
+  "nota": "Viste il 2 gennaio su altre pagine, non verificate: aprire la fonte prima di usarle, poi togliere la voce da qui. Buone per Rosa o nero? delle 21:00. Aperte alla fonte alle 16:40 del 2 gennaio e passate nel registro: Amey, Corazza, piano da tre rinforzi. Sono le voci per Rosa o nero? delle 21:00 (giro delle 18:40), non ancora usate.",
   "voci": [
-   "Amey (Frosinone) nome nuovo per la difesa, secondo il Giornale di Sicilia",
-   "Piano da tre rinforzi, due esterni offensivi e un centrale under, secondo il Corriere dello Sport",
-   "Corazza: Tuttosport riporta il prestito con obbligo a 6 milioni in caso di Serie A, il Corriere dello Sport non trova conferme",
    "Lista over: Bani e Pierozzi lascerebbero temporaneamente il posto a Mazzitelli e Joronen, secondo il Corriere dello Sport",
-   "Johnsen: nuovi esami la prossima settimana, secondo La Repubblica (coerente con quanto gia pubblicato)",
-   "Stankovic nuovo allenatore del Pisa, avversario del 16 gennaio: cercare il comunicato del club",
    "Orari di gennaio visti su un'altra pagina: Pisa 16/1 ore 19:30, Sudtirol 23/1 ore 15:00, Arezzo 30/1 ore 19:30. Verificare su palermofc.com e farne un calendario del mese da salvare"
   ]
  }
