@@ -1,0 +1,33 @@
+{
+ "tipo": "tempo",
+ "minuti": 120,
+ "svolta": 83,
+ "titolo": [
+  "C’ERAVAMO",
+  "QUASI"
+ ],
+ "frase": "Coppa Italia, 20 giugno 1979. Chimenti segna dopo un minuto e Palermo comincia a crederci.",
+ "dopo": [
+  "POI BRIO.",
+  "POI CAUSIO."
+ ],
+ "segni": [
+  [
+   1,
+   "Chimenti"
+  ],
+  [
+   45,
+   "45′"
+  ],
+  [
+   90,
+   "90′"
+  ],
+  [
+   117,
+   ""
+  ]
+ ],
+ "nota": "Juventus-Palermo 2-1 dopo i supplementari. Fonti: Corriere dello Sport, Wikipedia"
+}

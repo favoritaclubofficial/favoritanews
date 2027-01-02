@@ -46,9 +46,9 @@ def stampa(base,cop,col,usura=.5,seme=3):
 def carta(w,h,col):
     n=(rumore(h,w,1,1)-.5)*9+(rumore(h,w,90,2)-.5)*4; return np.clip(np.array(col,float)[None,None]+n[...,None],0,255)
 def maschera(w,h,fn): m=Image.new('L',(w,h)); fn(ImageDraw.Draw(m)); return np.asarray(m,float)/255
-def piede(d,D,y,col,M=56):
+def piede(d,D,y,col,M=56,W=1080):
     f=I(29,500)
-    for r in capo(D.get('nota',''),f,700)[:2]: d.text((M,y),r,font=f,fill=col,anchor='ls'); y+=36
+    for r in capo(D.get('nota',''),f,700)[:2]: d.text((W-M,y),r,font=f,fill=col,anchor='rs'); y+=36
 def marchio(d,W,y,col,M=56): d.text((W-M,y),'Favorita News',font=ImageFont.truetype(f'{K}/gloock.ttf',36),fill=col,anchor='rs')
 
 def manifesto(D,W,H,st):
@@ -65,10 +65,10 @@ def manifesto(D,W,H,st):
     base=stampa(base,m,(255,244,248) if nero else INK,.45,5)
     im=Image.fromarray(base.astype('uint8')); d=ImageDraw.Draw(im); c=PALE if nero else INK
     if D.get('etichetta'): d.text((M+4,su+30),D['etichetta'].capitalize(),font=I(38,700),fill=c,anchor='ls'); d.line((M+4,su+46,W-M,su+46),fill=c,width=4)
-    alt=(150 if D.get('testo') else 76)+(0 if not st else 20); d.rectangle((0,giu-alt+20,W,H),fill=fondo if not nero else INK)   # striscia pulita per leggere il testo
+    alt=(225 if D.get('testo') else 130)+(0 if not st else 20); d.rectangle((0,giu-alt+20,W,H),fill=fondo if not nero else INK)   # striscia pulita per leggere il testo
     yy=giu-alt+78
     if D.get('testo'): d.text((M+4,yy),D['testo'],font=adatta(D['testo'],W-2*M-8,44),fill=c,anchor='ls'); yy+=62
-    piede(d,D,yy,c,M+4); marchio(d,W,yy,c,M+4); return im
+    marchio(d,W,yy,c,M+4); piede(d,D,yy+42,c,M+4); return im
 def adatta(t,w,s):
     while I(s,650).getlength(t)>w and s>26: s-=1
     return I(s,650)

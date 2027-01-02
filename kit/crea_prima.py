@@ -16,6 +16,7 @@ T={'nero':dict(bg=INK,tit=W,tx=CH,box=PINK,bt=INK),'rosa':dict(bg=PINK,tit=INK,t
 M=60; L=1080-2*M; PAD=26; GAP=22   # margine, larghezza utile, bordo della fascia, spazio fra le righe
 
 def A(s,w=800,x=82):
+    if x>=90: f=ImageFont.truetype(f'{K}/instrument.ttf',int(s)); f.set_variation_by_axes([max(400,min(700,w)) if b'eight' in a['name'] else 100 for a in f.get_variation_axes()]); return f
     f=ImageFont.truetype(f'{K}/archivo.ttf',int(s))
     f.set_variation_by_axes([w if b'eight' in a['name'] else x for a in f.get_variation_axes()]); return f
 def G(s): return ImageFont.truetype(f'{K}/gloock.ttf',int(s))
@@ -85,10 +86,10 @@ def fondo(D,p,H,alto,m,foto,zoom=1.0):
 def nota(im,m,p,a=1.0):
     if a<=0: return
     c=tuple(round(x*a+y*(1-a)) for x,y in zip(p['tx'],p['bg'])); d=ImageDraw.Draw(im)
-    for i,t in enumerate(m['note']): d.text((M,m['ny']+i*42),t,font=m['nf'],fill=c,anchor='la')
+    for i,t in enumerate(m['note']): d.text((1080-M,m['ny']+i*42),t,font=m['nf'],fill=c,anchor='ra')
 
 def post(D,p,out):
-    alto=92; m=misura(D,alto,1350-52); foto=prepara_foto(D,1080,m['taglio']-alto); im=fondo(D,p,1350,alto,m,foto)
+    alto=92; m=misura(D,alto,1350-86); foto=prepara_foto(D,1080,m['taglio']-alto); im=fondo(D,p,1350,alto,m,foto)
     for i,r in enumerate(m['righe']): q=riga(r,p,i==len(m['righe'])-1); im.paste(q,(M,int(r[4])),q)
     nota(im,m,p); im.save(out,quality=94); print('ok',out)
 

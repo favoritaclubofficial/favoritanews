@@ -18,7 +18,7 @@ CSS='''@font-face{font-family:A;src:url("file://%s/archivo.ttf");font-weight:100
 .grande{font-weight:900;font-stretch:62%%;line-height:.8;white-space:nowrap}.fit{display:inline-block;white-space:nowrap}
 .tab{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font-weight:800;font-stretch:80%%;font-size:50px}.tab>:last-child{text-align:right}
 .tab .r{font-weight:900;font-size:104px;line-height:1;font-stretch:75%%;padding:0 30px;font-variant-numeric:tabular-nums}
-.nota{font-size:27px;font-weight:500}'''%(K,K)
+@font-face{font-family:I;src:url("file://%s/instrument.ttf");font-weight:400 700}.nota{font:500 27px/1.25 I;text-align:right;padding-left:400px}'''%(K,K,K)
 def testa(): return f'<div class=testa><b>Favorita News</b><span>{e(D["data"])}</span></div>'
 def maglia(nome,num):
     n=len(nome); fs=min(92,int(620/max(n,1)/.52))
@@ -42,7 +42,7 @@ def tab(ris): return f'<div class=tab><span>{e(D["casa"])}</span><span class=r>{
 def gol(s,st):
     H=1920 if st else 1350; top=245 if st else 0
     prot=f'<img src="{url(s["giocatore_foto"])}" style="width:100%;height:100%;object-fit:contain;object-position:bottom">' if s.get('giocatore_foto') else maglia(s['giocatore'],s['numero'])
-    base=1530 if st else 1350; ph=430
+    base=1530 if st else 1350; ph=430 if st else 505
     return f'''<div style="position:absolute;inset:0;background:url('{url(s["foto"])}') center/cover;filter:grayscale(1) contrast(1.15) brightness(.55)"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(#18081099,#d1437f88 45%,#180810 88%)"></div>
 <div style="position:absolute;left:60px;right:60px;top:{top+50}px">{testa()}</div>

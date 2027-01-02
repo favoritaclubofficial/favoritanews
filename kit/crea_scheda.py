@@ -16,6 +16,8 @@ INK=(24,8,16); PINK=(247,178,207); CH=(255,221,234); W=(255,255,255); HOT=(222,7
 T={'nero':dict(bg=INK,tit=W,tx=CH,box=(47,22,35),bt=PINK,bx=CH,eb=PINK,et=INK,off=(84,48,65),on=PINK),
    'rosa':dict(bg=PINK,tit=INK,tx=INK,box=(255,226,237),bt=INK,bx=INK,eb=INK,et=PINK,off=(229,150,184),on=INK)}
 def A(s,w=800,x=82):
+    if x>=90: f=ImageFont.truetype(f'{K}/instrument.ttf',int(s)); f.set_variation_by_axes([max(400,min(700,w)) if b'eight' in a['name'] else 100 for a in f.get_variation_axes()]); return f
+    x=64; w=900
     f=ImageFont.truetype(f'{K}/archivo.ttf',int(s)); ax=[a['name'] for a in f.get_variation_axes()]
     f.set_variation_by_axes([w if b'eight' in a else x for a in ax]); return f
 def wrap(d,t,f,w):
@@ -35,7 +37,7 @@ def put(d,x,y,t,w,h,mx,mn,c,wt=800,wd=82,lh=1.0,fisso=False):
     return y
 def etichetta(d,t,y,p):
     if not t: return
-    f=A(32,750,90); w=d.textlength(t,font=f); d.rounded_rectangle((72,y,72+w+44,y+60),30,fill=p['eb']); d.text((94,y+30),t,font=f,fill=p['et'],anchor='lm')
+    f=A(32,750,90); w=d.textlength(t,font=f); d.rectangle((72,y,72+w+44,y+60),fill=p['eb']); d.text((94,y+30),t,font=f,fill=p['et'],anchor='lm')
 def scala(d,y,n,p,x0=72,x1=1008,nomi=True):
     w=(x1-x0-24)/4
     for i,t in enumerate(['Accostato','Contatti','Offerta','Ufficiale']):
@@ -125,8 +127,8 @@ for i,s in enumerate(D['slide'],1):
         if s.get('invito'): f=A(50,760,88); d.rounded_rectangle((72,1470,1008,1590),60,fill=p['eb']); d.text((540,1530),s['invito'],font=f,fill=p['et'],anchor='mm')
     G=ImageFont.truetype(f'{K}/gloock.ttf',32); c=p['tx']
     if k!='sondaggio':
-        d.ellipse((72,1236,122,1286),outline=c,width=3); d.text((97,1261),'F',font=G,fill=c,anchor='mm'); d.text((138,1261),'favoritanews',font=A(30,620,95),fill=c,anchor='lm')
+        d.text((1008,1258),'Favorita News',font=ImageFont.truetype(f'{K}/gloock.ttf',40),fill=c,anchor='rs')
         if N>1:
-            for j in range(N): d.ellipse((1008-(N-j)*26,1254,1008-(N-j)*26+14,1268),fill=p['on'] if j==i-1 else p['off'])
+            for j in range(N): d.ellipse((1020-(N-j)*26,1282,1020-(N-j)*26+14,1296),fill=p['on'] if j==i-1 else p['off'])
     else: d.text((540,1690),'favoritanews',font=A(34,640,95),fill=p['tx'],anchor='mm')
     im.save(f'{sys.argv[2]}-{i}.jpg',quality=94); print('ok',i,k)

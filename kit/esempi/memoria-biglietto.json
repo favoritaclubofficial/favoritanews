@@ -1,0 +1,28 @@
+{
+ "tipo": "biglietto",
+ "gara": "Serie B, 44ª giornata",
+ "data": "29 maggio 2004",
+ "casa": "PALERMO",
+ "gol_casa": "3",
+ "ospiti": "TRIESTINA",
+ "gol_ospiti": "1",
+ "righe": [
+  [
+   "Stadio",
+   "Renzo Barbera"
+  ],
+  [
+   "Gol",
+   "Toni, Toni, Filippini"
+  ],
+  [
+   "Settore",
+   "Tutti in piedi"
+  ]
+ ],
+ "tagliando": [
+  "SERIE A",
+  "Dopo 31 anni di attesa"
+ ],
+ "nota": "Grafica ispirata a un biglietto. Fonti: Balarm, l’Unità"
+}

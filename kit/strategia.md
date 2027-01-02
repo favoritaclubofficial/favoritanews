@@ -5,6 +5,8 @@ Visione: il Palermo spiegato da chi lo ama. Cosa è vero, cosa è voce, cosa dic
 ## Grafica: mai due copertine uguali di fila
 - Prima di disegnare guarda le ultime 3 copertine in caroselli/ e scegli un taglio diverso.
 - crea_taglio.py: manifesto (stampa retinata, per voci forti e vigilie), cifra (la curva dentro il numero, per i dati), sciarpa (a maglia, per le giornate di partita e i tifosi: al massimo una a settimana). crea_prima.py per le notizie secche.
+- In basso a sinistra mai testo: Instagram ci scrive le visualizzazioni. Marchio e fonte a destra. Titoli in Archivo stretto, testi in Instrument, marchio in Gloock.
+- crea_memoria.py: serie "Memoria rosanero" (bicchiere, biglietto, folla, scala, tempo, maioliche, solorosa, targa). Non pubblicare finché il proprietario non sceglie quali usare.
 - Evitare l'effetto finto: niente riquadri arrotondati in copertina, niente etichette a pillola, niente sfumature, un'idea sola, poche parole, foto vere.
 
 ## Punteggio dei post (ogni lunedì, per rubrica, taglio e formato)
