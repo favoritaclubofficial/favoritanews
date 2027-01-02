@@ -17,7 +17,13 @@ Visione: il Palermo spiegato da chi lo ama. Cosa è vero, cosa è voce, cosa dic
 - Quando due testate non concordano, dirlo nel titolo: è il contenuto che ci distingue.
 - Le altre pagine servono solo come segnalazione: la notizia si riapre alla fonte prima di usarla.
 
+## Rosanero TV, letta dagli screenshot del 2 gennaio (età dei post diversa: confronto indicativo)
+- Vanno meglio i giocatori di oggi (circa 200 mi piace e 13-23 condivisioni in 15 ore) che compleanni e accadde oggi (10-22 in 4-5 ore). Quasi zero commenti ovunque: pubblicano, non fanno parlare. Il nostro spazio è la conversazione.
+- Non copiamo le foto private dei giocatori: niente vacanze, famiglie o bambini. Lo stesso affetto si dà con i numeri e le partite.
+- Gli ex solo se legati a una partita in arrivo o a un ricordo da raccontare, non per ogni compleanno.
+
 ## Da spingere
+- Calendario del mese, pensato per essere salvato e mandato.
 - "Rosa o nero?" la sera, dati incrociati, analisi delle partite, reel e foto dalla curva.
 ## Da evitare
 - Volti di giocatori non collegati alla notizia, titoli che promettono più del testo, doppioni di una voce già trattata.
