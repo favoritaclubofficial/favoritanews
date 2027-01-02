@@ -1,6 +1,6 @@
 {
  "nota": "Notizie gia trattate. Aggiornare a ogni giro con novita. Tenere le ultime 60.",
- "ultimo_controllo": "2027-01-01T21:00:00+01:00",
+ "ultimo_controllo": "2027-01-02T13:40:00+01:00",
  "notizie": [
   {
    "data": "2026-12-30",
@@ -116,7 +116,7 @@
    "post": ""
   }
  ],
- "copertura": "Nel giro delle 21 del 1 gennaio le pagine lette erano copie ferme alle 14:15 (Mediagol) o prima: ricontrollare le notizie uscite dal pomeriggio del 1 gennaio.",
+ "copertura": "Nel giro delle 13:40 del 2 gennaio le copie di Mediagol erano ferme alle 6-7 del mattino: ricontrollare le notizie uscite dalla mattina del 2 gennaio.",
  "segnalazioni_da_verificare": {
   "nota": "Viste il 2 gennaio su altre pagine, non verificate: aprire la fonte prima di usarle, poi togliere la voce da qui. Buone per Rosa o nero? delle 21:00.",
   "voci": [
