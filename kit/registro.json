@@ -105,5 +105,16 @@
    "post": "2027-01-02-city-palermo"
   }
  ],
- "copertura": "Nel giro delle 21 del 1 gennaio le pagine lette erano copie ferme alle 14:15 (Mediagol) o prima: ricontrollare le notizie uscite dal pomeriggio del 1 gennaio."
+ "copertura": "Nel giro delle 21 del 1 gennaio le pagine lette erano copie ferme alle 14:15 (Mediagol) o prima: ricontrollare le notizie uscite dal pomeriggio del 1 gennaio.",
+ "segnalazioni_da_verificare": {
+  "nota": "Viste il 2 gennaio su altre pagine, non verificate: aprire la fonte prima di usarle, poi togliere la voce da qui. Buone per Rosa o nero? delle 21:00.",
+  "voci": [
+   "Amey (Frosinone) nome nuovo per la difesa, secondo il Giornale di Sicilia",
+   "Piano da tre rinforzi, due esterni offensivi e un centrale under, secondo il Corriere dello Sport",
+   "Corazza: Tuttosport riporta il prestito con obbligo a 6 milioni in caso di Serie A, il Corriere dello Sport non trova conferme",
+   "Lista over: Bani e Pierozzi lascerebbero temporaneamente il posto a Mazzitelli e Joronen, secondo il Corriere dello Sport",
+   "Johnsen: nuovi esami la prossima settimana, secondo La Repubblica (coerente con quanto gia pubblicato)",
+   "Stankovic nuovo allenatore del Pisa, avversario del 16 gennaio: cercare il comunicato del club"
+  ]
+ }
 }
