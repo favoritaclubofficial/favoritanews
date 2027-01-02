@@ -1,0 +1,23 @@
+{
+ "tipo": "listino",
+ "titolo": [
+  "QUANTO COSTA",
+  "ESSERCI"
+ ],
+ "righe": [
+  [
+   "Curva",
+   "23 €"
+  ],
+  [
+   "Gradinata superiore",
+   "30 €"
+  ],
+  [
+   "Gradinata inferiore",
+   "35 €"
+  ]
+ ],
+ "frase": "Interi. Ridotti sul sito del Palermo FC.",
+ "nota": "Fonte: Mediagol"
+}

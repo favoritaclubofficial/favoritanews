@@ -6,6 +6,10 @@
 # scala: titolo, lettere[[lettera,anno] x4, l'ultima e' quella che manca], frase
 # tempo: minuti, svolta (minuto in cui la pagina diventa nera), titolo[], frase, dopo[], segni[[minuto,testo]]
 # maioliche: riga1 (4 segni), riga2 (4 segni), frase      solorosa: foto, posizione, titolo[], frase      targa: righe[], frase
+# album: titolo[], nomi[[COGNOME,club] x4], frase (voci di mercato)   trattativa: nome, stato 1-4, sopra, frase (il cognome si riempie quanto e' avanti)
+# notizia: tema rosa|nero, etichetta, data, titolo[2-4 righe corte, oppure [riga,larghezza]], frase   classifica: cifra, sopra, gruppi[[n,nome] x3], frase (21 partite al massimo)
+# listino: titolo[], righe[[nome,prezzo] x3], frase      pronostico: titolo, casa, ospiti, frase
+# "storia": {...} facoltativo, campi diversi solo nella storia (per esempio "frase":"Vota nei commenti del post")
 # In basso a sinistra non c'e' mai testo: Instagram ci scrive sopra le visualizzazioni. Font: Archivo stretto, Gloock solo per il marchio e la targa.
 import json,sys,os,html,base64,io
 import numpy as np
@@ -78,20 +82,48 @@ def solorosa(H):
     m=np.asarray(Image.fromarray(m).filter(ImageFilter.MedianFilter(3)).filter(ImageFilter.GaussianBlur(1.2)),float)[...,None]/255
     g=(a@[.3,.59,.11])[...,None]; g=np.clip((g-.5)*1.25+.43,0,1)*np.array([1,.97,.98]); l=(a@[.3,.59,.11])[...,None]; ro=np.clip(np.array([1.0,.42,.68])*(.35+l*1.15),0,1)
     b=io.BytesIO(); Image.fromarray(((g*(1-m)+ro*m)*(1-.62*np.clip(1-(np.arange(H)[:,None,None]-(H-1350)/2)/620,0,1))*255).astype('uint8')).save(b,'JPEG',quality=95); u='data:image/jpeg;base64,'+base64.b64encode(b.getvalue()).decode(); o=-int((H-1350)/2)
-    return INK,f'''<img src="{u}" class=a style="left:0;top:{o}px"><div class=a style="left:60px;top:70px;color:#fff">{''.join('<div style="margin-bottom:24px">'+R(t,w,230)+'</div>' for t,w in D["titolo"])}</div><div class=a style="left:0;right:0;bottom:{o}px;height:{170-o}px;background:{INK}"></div><div class=p style="color:{PINK};bottom:36px;max-width:640px"><b>Favorita News</b>{e(D["frase"])}</div>'''
+    return INK,f'''<img src="{u}" class=a style="left:0;top:{o}px"><div class=a style="left:60px;top:70px;color:#fff">{''.join('<div style="margin-bottom:24px">'+R(t,w,230)+'</div>' for t,w in D["titolo"])}</div><div class=a style="left:0;right:0;bottom:{o}px;height:{170-o}px;background:{INK}"></div><div class=p style="color:{PINK};bottom:34px;max-width:860px;font-size:32px"><b>Favorita News</b>{e(D["frase"])}</div>'''
 def targa(H):
     r=''.join(f'<div style="font-size:{s}px;line-height:1.12;margin:{m}px 0">{e(t)}</div>' for t,s,m in D['righe'])
     v=''.join(f'<i class=a style="{p};width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fbe2b5,#a8793a 55%,#5b3c14);box-shadow:3px 5px 8px #0007"></i>' for p in('left:34px;top:34px','right:34px;top:34px','left:34px;bottom:34px','right:34px;bottom:34px'))
     return PINK,f'''<svg class=a style="left:0;top:-300px" width=1080 height=1950><filter id=mu><feTurbulence type=fractalNoise baseFrequency=".018 .022" numOctaves=5 seed=8 /><feDiffuseLighting surfaceScale=5 lighting-color="#f3a6c5"><feDistantLight azimuth=235 elevation=62 /></feDiffuseLighting></filter><rect width=1080 height=1950 filter="url(#mu)"/></svg>
 <div class=a style="left:84px;top:130px;width:912px;height:960px;box-shadow:10px 16px 26px #2a0618aa,inset 3px 3px 0 #fff,inset -4px -4px 0 #a99a98;background:#efe9e5;overflow:hidden"><svg class=a width=912 height=960 style="left:0;top:0"><filter id=ma><feTurbulence type=turbulence baseFrequency=".004 .009" numOctaves=5 seed=21 /><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .36  0 0 0 0 .4  -5 0 0 0 .78"/></filter><rect width=912 height=960 filter="url(#ma)" opacity=.55 /></svg>{v}
 <div class=a style="inset:0;display:flex;flex-direction:column;justify-content:center;text-align:center;font-family:G;color:#35111f;text-shadow:1px 2px 0 #fff,-1px -1px 0 #0005;padding:0 70px">{r}</div></div><div class=p style="color:{INK};font-weight:650"><b>Favorita News</b>{e(D.get("nota",""))}</div>'''
+
+def album(H):
+    c=''
+    for i,(n,t) in enumerate(D['nomi']):
+        x,y=60+(i%2)*492,360+(i//2)*385
+        c+=f'''<div class=a style="left:{x}px;top:{y}px;width:468px;height:361px;color:{PINK}"><svg class=a width=468 height=361 style="left:0;top:0"><rect x=3 y=3 width=462 height=355 fill=none stroke="{PINK}" stroke-width=5 stroke-dasharray="22 15"/></svg><div class=a style="left:32px;top:34px">{R(str(i+1),200,190)}</div><div class=a style="left:32px;bottom:72px;color:#fff">{R(n,404,120)}</div><div class=a style="left:32px;bottom:24px;font-size:31px">{e(t)}</div></div>'''
+    return INK,f'''<div class=a style="left:60px;top:60px;color:#fff">{''.join('<div style="margin-bottom:22px">'+R(t,960,150)+'</div>' for t in D["titolo"])}</div>{c}<div class=a style="right:60px;bottom:{146 if D.get("nota") else 110}px;width:900px;text-align:right;font-size:36px;font-weight:650;line-height:1.16;color:{PINK}">{e(D["frase"])}</div>'''+piede(PINK)
+def trattativa(H):
+    # il cognome si riempie quanto e' avanti la trattativa: 1 accostato, 2 contatti, 3 offerta, 4 ufficiale
+    st=D['stato']; rosa=st==4; bg,c=(PINK,INK) if rosa else (INK,PINK); q=250; n=''.join(f'<text x={60+i*q} y=905 style="font:{750 if i<st else 500} 32px I" fill="{c}" opacity={1 if i<st else .6}>{t}</text><rect x={60+i*q} y=850 width=226 height=10 fill="{c}" opacity={1 if i<st else .28} />' for i,t in enumerate(['Accostato','Contatti','Offerta','Ufficiale']))
+    return bg,f'''<div class=a style="left:60px;top:66px;width:900px;font-size:44px;line-height:1.16;color:{c}">{e(D["sopra"])}</div><svg class=a width=1080 height=1350 style="left:0;top:0"><defs><clipPath id=k><rect x=0 y=0 width={60+960*st/4} height=1350 /></clipPath><clipPath id=k2><rect x={60+960*st/4} y=0 width=1080 height=1350 /></clipPath></defs><g style="font-family:A;font-weight:900;font-stretch:62%"><g clip-path="url(#k2)"><text class=nome x=60 y=790 fill=none stroke="{c}" stroke-width=5 stroke-dasharray="20 13" vector-effect=non-scaling-stroke>{e(D["nome"])}</text></g><g clip-path="url(#k)"><text class=nome x=60 y=790 fill="{INK if rosa else '#fff'}">{e(D["nome"])}</text></g></g>{n}</svg>
+<div class=a style="left:60px;right:60px;top:970px;font-size:44px;line-height:1.18;color:{c}">{e(D["frase"])}</div><script>window.dopo=()=>{{for(const t of document.querySelectorAll('.nome')){{t.setAttribute('font-size',200);const w=t.getComputedTextLength(),kx=960/w,ky=Math.min(560/(200*.72),kx*2.6);t.setAttribute('x',0);t.setAttribute('y',0);t.setAttribute('transform',`translate(60 800) scale(${{kx}} ${{ky}})`)}}}}</script>'''+piede(c)
+def notizia(H):
+    nero=D.get('tema')=='nero'; bg,c=(INK,PINK) if nero else (PINK,INK); t=[x if isinstance(x,list) else [x,960] for x in D['titolo']]
+    return bg,f'''<div class=a style="left:60px;right:60px;top:62px;font-size:40px;font-weight:650;color:{c};display:flex;justify-content:space-between"><span>{e(D.get("etichetta",""))}</span><span>{e(D.get("data",""))}</span></div><div class="a alto" data-h=860 style="left:60px;top:170px;color:{'#fff' if nero else INK}">{''.join('<div class=rg>'+R(a,w,520)+'</div>' for a,w in t)}</div><div class=a style="left:60px;right:60px;top:1050px;font-size:44px;line-height:1.16;color:{c}">{e(D["frase"])}</div>'''+piede(c)
+def classifica(H):
+    o='';i=0
+    for k,(n,lab) in enumerate(D['gruppi']):
+        for j in range(n):
+            x,y=60+i%7*139,590+i//7*139
+            o+=(f'<circle cx={x+60} cy={y+60} r=60 fill="{INK}"/>' if k==0 else f'<circle cx={x+60} cy={y+60} r=57 fill=none stroke="{INK}" stroke-width=6 /><path d="M{x+60} {y+3}A57 57 0 0 0 {x+60} {y+117}Z" fill="{INK}"/>' if k==1 else f'<circle cx={x+60} cy={y+60} r=56 fill=none stroke="{INK}" stroke-width=6 stroke-dasharray="20 13"/>'); i+=1
+    return PINK,f'''<div class=a style="left:60px;top:70px;color:{INK}">{R(D["cifra"],500,540)}</div><div class=a style="left:540px;top:78px;width:480px;font-size:46px;line-height:1.14;font-weight:650;color:{INK}">{e(D["sopra"])}</div><svg class=a width=1080 height=1350 style="left:0;top:0">{o}</svg><div class=a style="left:60px;right:60px;top:1035px;font-size:42px;line-height:1.18;color:{INK}">{e(D["frase"])}</div>'''+piede(INK)
+def listino(H):
+    r=''.join(f'<div style="display:flex;align-items:flex-end;justify-content:space-between;border-top:6px solid;padding:32px 0 32px"><span style="font-size:46px;font-weight:650;line-height:1">{e(a)}</span>{R(b,420,210)}</div>' for a,b in D['righe'])
+    return PINK,f'''<div class=a style="left:60px;right:60px;top:66px;color:{INK}">{''.join('<div style="margin-bottom:22px">'+R(t,960,170)+'</div>' for t in D["titolo"])}<div style="margin-top:44px">{r}<div style="border-top:6px solid;padding-top:24px;font-size:36px">{e(D["frase"])}</div></div></div>'''+piede(INK)
+def pronostico(H):
+    b=lambda x:f'<rect x={x} y=430 width=390 height=440 fill=none stroke="{PINK}" stroke-width=7 stroke-dasharray="26 17"/><text x={x+195} y=745 text-anchor=middle font-size=260 fill="{PINK}" style="font-family:A;font-weight:900;font-stretch:62%">?</text>'
+    return INK,f'''<div class=a style="left:60px;top:70px;color:#fff">{R(D["titolo"],960,250)}</div><svg class=a width=1080 height=1350 style="left:0;top:0">{b(60)}{b(630)}<rect x=500 y=636 width=80 height=28 fill="{PINK}"/></svg><div class=a style="left:60px;width:390px;top:900px;text-align:center;color:{PINK}">{R(D["casa"],390,90)}</div><div class=a style="left:630px;width:390px;top:900px;text-align:center;color:{PINK}">{R(D["ospiti"],390,90)}</div><div class=a style="left:60px;right:60px;top:1030px;font-size:42px;line-height:1.18;color:{PINK}">{e(D["frase"])}</div>'''+piede(PINK)
 JS='''async()=>{await document.fonts.load('900 50px A');await document.fonts.load('50px G');await document.fonts.load('600 50px I');await document.fonts.ready;
-for(const x of document.querySelectorAll('.f')){let f=+x.dataset.max;x.style.fontSize=f+'px';while(x.offsetWidth>+x.dataset.w&&f>30){f-=2;x.style.fontSize=f+'px'}}if(window.dopo)dopo();await new Promise(r=>setTimeout(r,300))}'''
-fn=dict(bicchiere=bicchiere,biglietto=biglietto,folla=folla,scala=scala,tempo=tempo,maioliche=maioliche,solorosa=solorosa,targa=targa)[D['tipo']]
+for(const x of document.querySelectorAll('.f')){let f=+x.dataset.max;x.style.fontSize=f+'px';while(x.offsetWidth>+x.dataset.w&&f>30){f-=2;x.style.fontSize=f+'px'}}for(const b of document.querySelectorAll('.alto')){const r=[...b.querySelectorAll('.rg')],g=26;let h=0;for(const x of r){const f=x.firstChild,z=parseFloat(f.style.fontSize);h+=z*.72}let k=Math.min(1.5,(+b.dataset.h-g*(r.length-1))/h);let y=0;for(const x of r){const f=x.firstChild,z=parseFloat(f.style.fontSize);x.style.cssText=`position:absolute;left:0;top:${y-z*k*.04}px;transform-origin:0 0;transform:scaleY(${k})`;y+=z*.72*k+g}}if(window.dopo)dopo();await new Promise(r=>setTimeout(r,300))}'''
+fn=dict(bicchiere=bicchiere,biglietto=biglietto,folla=folla,scala=scala,tempo=tempo,maioliche=maioliche,solorosa=solorosa,targa=targa,album=album,trattativa=trattativa,notizia=notizia,classifica=classifica,listino=listino,pronostico=pronostico)[D['tipo']]; B0=dict(D)
 with sync_playwright() as P:
     b=P.chromium.launch(); pg=b.new_page(); pg.on('pageerror',lambda x:sys.exit(str(x))); tmp=os.path.abspath(out+'-tmp.html')
     for H,n in((1350,''),(1920,'-storia')):
-        c,h=fn(H); bg=c if isinstance(c,str) else f'linear-gradient({c[0]} 50%,{c[1]} 50%)'; pg.set_viewport_size(dict(width=1080,height=H))
+        D=dict(B0,**(B0.get('storia',{}) if H==1920 else {})); c,h=fn(H); bg=c if isinstance(c,str) else f'linear-gradient({c[0]} 50%,{c[1]} 50%)'; pg.set_viewport_size(dict(width=1080,height=H))
         open(tmp,'w',encoding='utf-8').write(f'<!doctype html><meta charset=utf-8><style>{CSS}</style><body style="height:{H}px;background:{bg}"><div class=q style="top:{(H-1350)//2}px">{h}</div>')
         pg.goto('file://'+tmp); pg.evaluate(JS); pg.screenshot(path=f'{out}{n}.jpg',type='jpeg',quality=94)
     os.remove(tmp); b.close(); print('ok',out)

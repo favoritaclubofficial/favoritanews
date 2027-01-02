@@ -79,14 +79,14 @@ for i,s in enumerate(D['slide'],1):
         if s.get('stato'): scala(d,458,s['stato'],p)
         y0=560 if s.get('stato') else 480; h=(1120-y0-16)/2 if s.get('nota') else (1190-y0-16)/2
         for j,(a,b) in enumerate(s['box']):
-            x=72+(j%2)*476; y=y0+(j//2)*(h+16); d.rounded_rectangle((x,y,x+460,y+h),28,fill=p['box'])
+            x=72+(j%2)*476; y=y0+(j//2)*(h+16); d.rounded_rectangle((x,y,x+460,y+h),0,fill=p['box'])
             q=put(d,x+32,y+36,a,396,110,78,42,p['bt'],840,80,.98); put(d,x+32,q+16,b,396,y+h-q-36,36,28,p['bx'],500,95,1.22)
         put(d,72,1138,s.get('nota'),936,84,32,26,p['tx'],500,95,1.25)
     elif k in('elenco','confronto'):
         etichetta(d,s.get('etichetta'),72,p); y=put(d,72,186,s['titolo'],936,230,120,72,p['tit'],860,80,.96)+40
         R=s.get('righe') or s['barre']; h=min(250,(1110-y-16*(len(R)-1))/len(R))
         for r in R:
-            d.rounded_rectangle((72,y,1008,y+h),28,fill=p['box'])
+            d.rounded_rectangle((72,y,1008,y+h),0,fill=p['box'])
             if k=='elenco':
                 f=A(66,840,80); d.text((104,y+30),r[0],font=f,fill=p['bt'],anchor='lt'); d.text((104+d.textlength(r[0],font=f)+20,y+79),r[1],font=A(32,560,95),fill=p['bx'],anchor='ls')
                 put(d,104,y+98,r[2],872,h-98-(44 if r[3] else 16),34,26,p['bx'],500,95,1.22)
@@ -102,13 +102,13 @@ for i,s in enumerate(D['slide'],1):
         if len(O)>4:   # da 5 a 8 nomi brevi: due colonne
             r=(len(O)+1)//2; h=(1030-y)/r-16
             for j,o in enumerate(O):
-                x=72+(j%2)*476; q=y+(j//2)*(h+16); d.rounded_rectangle((x,q,x+460,q+h),28,fill=p['box']); f=A(62,820,80)
+                x=72+(j%2)*476; q=y+(j//2)*(h+16); d.rounded_rectangle((x,q,x+460,q+h),0,fill=p['box']); f=A(62,820,80)
                 while d.textlength(o,font=f)>390: f=A(f.size-2,820,80)
                 d.text((x+32,q+h/2),o,font=f,fill=p['bt'],anchor='lm')
             y+=r*(h+16); O=[]; s['opzioni']=[1]
         h=min(124,(1030-y)/max(1,len(O))-16)
         for j,o in enumerate(O,1):
-            d.rounded_rectangle((72,y,1008,y+h),28,fill=p['box']); d.rounded_rectangle((72,y,72+h,y+h),28,fill=p['eb'])
+            d.rounded_rectangle((72,y,1008,y+h),0,fill=p['box']); d.rounded_rectangle((72,y,72+h,y+h),0,fill=p['eb'])
             d.text((72+h/2,y+h/2),str(j),font=A(64,860,80),fill=p['et'],anchor='mm'); f=A(56,800,82)
             while d.textlength(o,font=f)>840-h: f=A(f.size-2,800,82)
             d.text((72+h+32,y+h/2),o,font=f,fill=p['bt'],anchor='lm'); y+=h+16
@@ -119,12 +119,12 @@ for i,s in enumerate(D['slide'],1):
         if O:   # risposte da votare nei commenti: 4 in due colonne, altrimenti in fila; "numeri": true se il post le numera
             c=2 if len(O)==4 else 1; r=(len(O)+c-1)//c; h=min(128,(1440-y)/r-16); w=(936-16*(c-1))/c
             for j,o in enumerate(O):
-                x=72+(j%c)*(w+16); q=y+(j//c)*(h+16); d.rounded_rectangle((x,q,x+w,q+h),28,fill=p['box']); n=0
-                if s.get('numeri'): n=h; d.rounded_rectangle((x,q,x+h,q+h),28,fill=p['eb']); d.text((x+h/2,q+h/2),str(j+1),font=A(56,860,80),fill=p['et'],anchor='mm')
+                x=72+(j%c)*(w+16); q=y+(j//c)*(h+16); d.rounded_rectangle((x,q,x+w,q+h),0,fill=p['box']); n=0
+                if s.get('numeri'): n=h; d.rounded_rectangle((x,q,x+h,q+h),0,fill=p['eb']); d.text((x+h/2,q+h/2),str(j+1),font=A(56,860,80),fill=p['et'],anchor='mm')
                 f=A(54,800,82)
                 while d.textlength(o,font=f)>w-n-56: f=A(f.size-2,800,82)
                 d.text((x+n+28,q+h/2),o,font=f,fill=p['bt'],anchor='lm')
-        if s.get('invito'): f=A(50,760,88); d.rounded_rectangle((72,1470,1008,1590),60,fill=p['eb']); d.text((540,1530),s['invito'],font=f,fill=p['et'],anchor='mm')
+        if s.get('invito'): f=A(50,760,88); d.rounded_rectangle((72,1470,1008,1590),0,fill=p['eb']); d.text((540,1530),s['invito'],font=f,fill=p['et'],anchor='mm')
     G=ImageFont.truetype(f'{K}/gloock.ttf',32); c=p['tx']
     if k!='sondaggio':
         d.text((1008,1258),'Favorita News',font=ImageFont.truetype(f'{K}/gloock.ttf',40),fill=c,anchor='rs')

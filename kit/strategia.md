@@ -2,12 +2,13 @@
 
 Visione: il Palermo spiegato da chi lo ama. Cosa è vero, cosa è voce, cosa dicono i numeri.
 
-## Grafica: mai due copertine uguali di fila
-- Prima di disegnare guarda le ultime 3 copertine in caroselli/ e scegli un taglio diverso.
-- crea_taglio.py: manifesto (stampa retinata, per voci forti e vigilie), cifra (la curva dentro il numero, per i dati), sciarpa (a maglia, per le giornate di partita e i tifosi: al massimo una a settimana). crea_prima.py per le notizie secche.
+## Grafica: lo stile e' "Memoria rosanero" (scelto il 2 gennaio, vale per tutto)
+- Ogni copertina e' un oggetto o un'idea sola, disegnata piena: poche parole enormi, fondo piatto, niente effetti. Si usa crea_memoria.py, esempi in kit/esempi/memoria-*.json.
+- Notizia secca: notizia (rosa confermato, nero voce). Mercato su un nome: trattativa (il cognome si riempie quanto e' avanti). Mercato con piu' nomi: album. Il tratteggio vuol dire "non ancora".
+- Partite: solorosa, classifica, listino, pronostico, maioliche, biglietto. Storia: biglietto, folla, scala, tempo, targa, bicchiere. Foto: solorosa.
+- Mai due tipi uguali di fila. Gli oggetti storici (biglietto, folla, targa, bicchiere, scala, tempo, maioliche) valgono finche' sono rari: massimo uno al giorno, ogni volta con un fatto nuovo.
+- Se l'idea non entra in un tipo, aggiungine uno a crea_memoria.py con gli stessi caratteri e colori. crea_taglio.py (cifra, sciarpa, manifesto) resta per variare; crea_scheda.py solo per slide interne; crea_partita.py per gol, intervallo e finale.
 - In basso a sinistra mai testo: Instagram ci scrive le visualizzazioni. Marchio e fonte a destra. Titoli in Archivo stretto, testi in Instrument, marchio in Gloock.
-- crea_memoria.py: serie "Memoria rosanero" (bicchiere, biglietto, folla, scala, tempo, maioliche, solorosa, targa). Non pubblicare finché il proprietario non sceglie quali usare.
-- Evitare l'effetto finto: niente riquadri arrotondati in copertina, niente etichette a pillola, niente sfumature, un'idea sola, poche parole, foto vere.
 
 ## Punteggio dei post (ogni lunedì, per rubrica, taglio e formato)
 - Punti = (condivisioni x 5 + salvataggi x 3 + commenti x 2 + mi piace) diviso la copertura, per 1000. Si confrontano post con almeno 48 ore di vita.
